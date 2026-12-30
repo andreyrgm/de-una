@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Acceso | De una</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../styles.css" rel="stylesheet"/>
+</head>
+<body class="auth-body">
+<main class="auth-page">
+<!-- LEFT PANEL -->
+<section class="auth-brand-panel">
+<a class="auth-logo" href="../index.html"><img alt="De una" class="auth-logo-img" src="../assets/logo-lavanda.svg"/></a>
+<div class="auth-brand-content">
+<span class="auth-eyebrow">BIENVENIDO A DE UNA</span>
+<h1>Las oportunidades comienzan con un <span>primer paso.</span></h1>
+<p>
+          Una plataforma local para conectar jóvenes desde los 16 años con negocios de Meléndez que buscan talento y disposición para aprender.
+        </p>
+<div class="auth-illustration">
+<div class="auth-circle circle-one"></div>
+<div class="auth-circle circle-two"></div>
+<div class="auth-illustration-icon">
+<i class="bi bi-people-fill"></i>
+</div>
+<div class="auth-floating floating-one">
+<i class="bi bi-briefcase-fill"></i>
+<span>Nuevas oportunidades</span>
+</div>
+<div class="auth-floating floating-two">
+<i class="bi bi-stars"></i>
+<span>Tu talento importa</span>
+</div>
+</div>
+</div>
+<span class="auth-brand-footer">Conectando jóvenes y negocios de Meléndez, Cali.</span>
+</section>
+<!-- RIGHT PANEL -->
+<section class="auth-form-panel">
+<a class="auth-back" href="../index.html">
+<i class="bi bi-arrow-left"></i> Volver al inicio
+      </a>
+<div class="auth-form-container">
+<div class="auth-heading">
+<span class="section-label" id="authEyebrow">TU CUENTA</span>
+<h2 id="authTitle">Bienvenido de nuevo.</h2>
+<p id="authDescription">Ingresa tus datos para continuar.</p>
+</div>
+<!-- MODE SELECTOR -->
+<div class="auth-tabs">
+<button class="auth-tab active" data-mode="login" type="button">
+            Iniciar sesión
+          </button>
+<button class="auth-tab" data-mode="register" type="button">
+            Registrarse
+          </button>
+</div>
+<p class="auth-context-note">De una es un prototipo de demostración. Utiliza las credenciales de prueba; no introduzcas datos personales ni contraseñas reales.</p>
+<div class="demo-credentials" aria-label="Credenciales de prueba">
+  <strong>Accesos de demostración</strong>
+  <div><span>Joven</span><code>joven@deuna.test</code></div>
+  <div><span>Negocio</span><code>negocio@deuna.test</code></div>
+  <small>Contraseña para ambos: <code>DeUna2026!</code></small>
+</div><p class="auth-age-note">El proyecto está dirigido a jóvenes desde los 16 años. Para adolescentes, cualquier vinculación debe cumplir las condiciones legales aplicables en Colombia.</p><form id="authForm" novalidate="">
+<!-- USER TYPE: REGISTER ONLY -->
+<div class="auth-user-type d-none" id="userTypeGroup">
+<label class="form-label">¿Cómo deseas participar?</label>
+<div class="user-type-options">
+<label class="user-type-option selected">
+<input checked="" name="userType" type="radio" value="candidate"/>
+<i class="bi bi-person"></i>
+<span>Joven</span>
+</label>
+<label class="user-type-option">
+<input name="userType" type="radio" value="company"/>
+<i class="bi bi-building"></i>
+<span>Negocio</span>
+</label>
+</div>
+</div>
+<!-- NAME -->
+<div class="auth-field d-none" id="nameGroup">
+<label class="form-label" for="fullName" id="nameLabel">
+              Nombre completo
+            </label>
+<input autocomplete="name" class="form-control" id="fullName" placeholder="Escribe tu nombre" type="text"/>
+<div class="invalid-feedback">Este campo es obligatorio.</div>
+</div>
+<!-- EMAIL -->
+<div class="auth-field">
+<label class="form-label" for="email">Correo electrónico</label>
+<div class="auth-input-wrapper">
+<i class="bi bi-envelope"></i>
+<input autocomplete="email" class="form-control" id="email" placeholder="usuario@example.com" required="" type="email"/>
+</div>
+<div class="invalid-feedback">Ingresa un correo válido.</div>
+</div>
+<!-- PASSWORD -->
+<div class="auth-field">
+<div class="password-label-row">
+<label class="form-label" for="password">Contraseña</label>
+<button class="forgot-password" id="forgotPassword" type="button">
+                ¿Olvidaste tu contraseña?
+              </button>
+</div>
+<div class="auth-input-wrapper">
+<i class="bi bi-lock"></i>
+<input autocomplete="current-password" class="form-control" id="password" minlength="6" placeholder="Ingresa tu contraseña" required="" type="password"/>
+<button aria-label="Mostrar contraseña" class="toggle-password" data-target="password" type="button">
+<i class="bi bi-eye"></i>
+</button>
+</div>
+<div class="invalid-feedback">La contraseña debe tener al menos 6 caracteres.</div>
+</div>
+<!-- CONFIRM PASSWORD -->
+<div class="auth-field d-none" id="confirmPasswordGroup">
+<label class="form-label" for="confirmPassword">
+              Confirmar contraseña
+            </label>
+<div class="auth-input-wrapper">
+<i class="bi bi-lock"></i>
+<input autocomplete="new-password" class="form-control" id="confirmPassword" placeholder="Repite tu contraseña" type="password"/>
+<button aria-label="Mostrar contraseña" class="toggle-password" data-target="confirmPassword" type="button">
+<i class="bi bi-eye"></i>
+</button>
+</div>
+<div class="invalid-feedback">Las contraseñas no coinciden.</div>
+</div>
+<!-- TERMS -->
+<div class="auth-terms d-none" id="termsGroup">
+<label>
+<input id="terms" type="checkbox"/>
+<span>
+                Acepto los términos y condiciones y la política de privacidad.
+              </span>
+</label>
+<div class="terms-error d-none" id="termsError">
+              Debes aceptar los términos para continuar.
+            </div>
+</div>
+<!-- SUBMIT -->
+<button class="btn btn-primary-custom auth-submit" id="submitButton" type="submit">
+            Iniciar sesión <i class="bi bi-arrow-right"></i>
+</button>
+<div class="auth-feedback d-none" id="authFeedback" role="status"></div>
+</form>
+<div class="auth-switch">
+<span id="switchText">¿Aún no tienes una cuenta?</span>
+<button id="switchMode" type="button">Regístrate</button>
+</div>
+</div>
+<span class="auth-copyright">
+        © 2026 De una · Proyecto académico de demostración.
+      </span>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../auth.js"></script>
+</body>
+</html>

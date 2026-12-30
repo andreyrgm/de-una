@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prototipo académico de una plataforma de oportunidades laborales para jóvenes de Meléndez, Cali.">
+  <title>De una | Tu primera oportunidad</title>
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/logo-morado.svg" alt="De una" class="logo-img">
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false"
+        aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#ofertas">Ofertas</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#como-funciona">Cómo funciona</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#empresas">Negocios</a>
+          </li>
+        </ul>
+
+        <div class="d-flex gap-2 align-items-center nav-actions">
+          <a href="pages/acceso.html" class="btn-login">Iniciar sesión</a>
+          <a href="pages/acceso.html" class="btn btn-primary-custom">Registrarse</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6 hero-content">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              OPORTUNIDADES CERCA DE TI · MELÉNDEZ
+            </span>
+
+            <h1>
+              Tu primer trabajo puede estar <span>más cerca.</span>
+            </h1>
+
+            <p class="hero-description">
+              Conectamos jóvenes de Meléndez con negocios del barrio
+              que buscan personas con ganas de aprender y trabajar.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 hero-actions">
+              <a href="#ofertas" class="btn btn-lavender">
+                Ver oportunidades
+                <i class="bi bi-arrow-up-right"></i>
+              </a>
+
+              <a href="#empresas" class="btn btn-outline-light-custom">
+                Tengo un negocio
+              </a>
+            </div>
+
+            <div class="hero-note">
+              <i class="bi bi-check-circle-fill"></i>
+              No necesitas experiencia para comenzar.
+            </div>
+            <p class="demo-note-home">Prototipo académico · Todas las vacantes y cuentas son ficticias.</p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-visual">
+
+              <div class="organic-shape"></div>
+
+              <img
+                class="hero-image"
+                src="assets/images/hero-de-una.jpg"
+                alt="Dos jóvenes trabajando juntos en una cafetería de barrio"
+              >
+
+              <div class="floating-card">
+                <div class="floating-icon">
+                  <i class="bi bi-briefcase-fill"></i>
+                </div>
+                <div>
+                  <strong>Oportunidades locales</strong>
+                  <span>Tu próximo paso empieza aquí.</span>
+                </div>
+              </div>
+
+              <div class="visual-decoration"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="offers-section section-padding" id="ofertas">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-label">OPORTUNIDADES EN MELÉNDEZ</span>
+            <h2>Un buen comienzo<br>puede estar <span>aquí.</span></h2>
+          </div>
+
+          <a href="pages/ofertas.html" class="text-link">
+            Ver todas las ofertas <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="row g-4 mt-2" id="featuredOffers">
+
+          <!-- OFERTA 1 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="job-card">
+              <div class="job-top">
+                <div class="company-logo logo-purple">T</div>
+                <span class="job-tag">Medio tiempo</span>
+              </div>
+
+              <h3>Auxiliar de tienda</h3>
+              <p class="company-name">Tienda La Esquina</p>
+
+              <div class="job-details">
+                <span><i class="bi bi-geo-alt"></i> Meléndez</span>
+                <span><i class="bi bi-clock"></i> Presencial</span>
+              </div>
+
+              <div class="job-bottom">
+                <span class="job-salary">Salario a convenir</span>
+                <a href="pages/detalle-oferta.html" aria-label="Ver oferta">
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- OFERTA 2 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="job-card">
+              <div class="job-top">
+                <div class="company-logo logo-lavender">C</div>
+                <span class="job-tag">Medio tiempo</span>
+              </div>
+
+              <h3>Auxiliar de cafetería</h3>
+              <p class="company-name">Café del Parque</p>
+
+              <div class="job-details">
+                <span><i class="bi bi-geo-alt"></i> Meléndez</span>
+                <span><i class="bi bi-clock"></i> Presencial</span>
+              </div>
+
+              <div class="job-bottom">
+                <span class="job-salary">Salario a convenir</span>
+                <span class="demo-detail-unavailable">Solo listado</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- OFERTA 3 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="job-card">
+              <div class="job-top">
+                <div class="company-logo logo-gray">P</div>
+                <span class="job-tag">Tiempo completo</span>
+              </div>
+
+              <h3>Apoyo en panadería</h3>
+              <p class="company-name">Panadería La Tradición</p>
+
+              <div class="job-details">
+                <span><i class="bi bi-geo-alt"></i> Meléndez</span>
+                <span><i class="bi bi-clock"></i> Presencial</span>
+              </div>
+
+              <div class="job-bottom">
+                <span class="job-salary">Salario a convenir</span>
+                <span class="demo-detail-unavailable">Solo listado</span>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section section-padding" id="como-funciona">
+      <div class="container">
+
+        <div class="text-center section-heading-centered">
+          <span class="section-label">ASÍ DE FÁCIL</span>
+          <h2>Encontrar trabajo<br><span>puede ser sencillo.</span></h2>
+          <p>Solo necesitas dar el primer paso.</p>
+        </div>
+
+        <div class="row g-4 mt-4">
+
+          <div class="col-md-4">
+            <div class="step-card">
+              <span class="step-number">01</span>
+              <div class="step-icon">
+                <i class="bi bi-search"></i>
+              </div>
+              <h3>Encuentra una oportunidad</h3>
+              <p>Explora trabajos cerca de tu barrio y descubre qué opciones tienes.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="step-card">
+              <span class="step-number">02</span>
+              <div class="step-icon">
+                <i class="bi bi-send"></i>
+              </div>
+              <h3>Postúlate</h3>
+              <p>Cuéntale al negocio que estás interesado y muestra lo que sabes hacer.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="step-card">
+              <span class="step-number">03</span>
+              <div class="step-icon">
+                <i class="bi bi-chat-dots"></i>
+              </div>
+              <h3>Conecta</h3>
+              <p>Ponte en contacto con el negocio y da el siguiente paso.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CANDIDATES AND BUSINESSES -->
+    <section class="audience-section section-padding">
+      <div class="container">
+        <div class="row g-4">
+
+          <!-- CANDIDATES -->
+          <div class="col-lg-6">
+            <div class="audience-card candidate-card">
+              <span class="section-label">PARA JÓVENES</span>
+
+              <h2>Tu primera oportunidad<br>empieza aquí.</h2>
+
+              <p>
+                No importa si todavía no tienes experiencia.
+                Descubre trabajos cerca de ti y demuestra lo que puedes hacer.
+              </p>
+
+              <a href="pages/acceso.html" class="btn btn-audience">
+                Encuentra trabajo <i class="bi bi-arrow-up-right"></i>
+              </a>
+
+              <div class="audience-decoration">
+                <i class="bi bi-person-workspace"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- BUSINESSES -->
+          <div class="col-lg-6" id="empresas">
+            <div class="audience-card company-card">
+              <span class="section-label">PARA NEGOCIOS LOCALES</span>
+
+              <h2>Encuentra personas<br>con ganas de trabajar.</h2>
+
+              <p>
+                ¿Tienes una tienda, cafetería o emprendimiento?
+                Conecta con jóvenes de Meléndez que buscan una oportunidad.
+              </p>
+
+              <a href="pages/acceso.html" class="btn btn-audience">
+                Publica una oportunidad <i class="bi bi-arrow-up-right"></i>
+              </a>
+
+              <div class="audience-decoration">
+                <i class="bi bi-shop"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container text-center">
+        <span class="section-label">TU BARRIO, NUEVAS OPORTUNIDADES</span>
+
+        <h2>
+          Tu próxima oportunidad<br>
+          <span>puede estar a la vuelta.</span>
+        </h2>
+
+        <a href="pages/acceso.html" class="btn btn-lavender">
+          Únete a De una <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+
+        <div class="col-lg-5">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/logo-lavanda.svg" alt="De una" class="logo-img">
+          </a>
+          <p>
+            Conectando jóvenes y negocios de Meléndez, Cali.
+            <br>Las oportunidades comienzan cerca.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Explora</h4>
+          <a href="pages/ofertas.html">Ofertas</a>
+          <a href="#como-funciona">Cómo funciona</a>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Plataforma</h4>
+          <a href="pages/acceso.html">Jóvenes</a>
+          <a href="#empresas">Negocios</a>
+        </div>
+
+        <div class="col-lg-3">
+          <h4>Demo académica</h4>
+<p>Las oportunidades y los perfiles son ficticios.</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 De una · Proyecto académico de demostración.</span>
+        <span>Hecho en Meléndez para conectar oportunidades.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

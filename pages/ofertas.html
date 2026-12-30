@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encuentra oportunidades laborales para jóvenes en Meléndez, Cali.">
+  <title>Ofertas laborales | De una</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html" aria-label="De una, inicio">
+        <img src="../assets/logo-morado.svg" alt="De una" height="38">
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-label="Abrir navegación" aria-controls="mainNavbar" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="ofertas.html">Ofertas</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#como-funciona">Cómo funciona</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#empresas">Empresas</a></li>
+        </ul>
+
+        <div class="d-flex gap-2 align-items-center nav-actions">
+          <a href="acceso.html" class="btn-login">Iniciar sesión</a>
+          <a href="acceso.html" class="btn btn-primary-custom">Registrarse</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="offers-page">
+
+    <!-- HEADER + SEARCH -->
+    <section class="offers-hero">
+      <div class="container">
+        <span class="section-label">OPORTUNIDADES CERCA DE TI</span>
+        <h1>Tu próximo trabajo <span>puede estar aquí.</span></h1>
+        <p>Explora oportunidades de pequeños negocios de Meléndez. Hay opciones para empezar, incluso si todavía no tienes experiencia.</p>
+
+        <div class="offers-browse-note">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Vacantes ficticias de demostración. Usa los filtros para explorar el prototipo. El detalle desarrollado corresponde a Auxiliar de tienda.</span>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="offers-results section-padding">
+      <div class="container">
+
+        <div class="results-heading">
+          <div>
+            <span class="section-label">DA EL PRIMER PASO</span>
+            <h2>Ofertas disponibles</h2>
+            <p id="resultsCount" aria-live="polite">Cargando oportunidades...</p>
+          </div>
+
+          <div class="sort-control">
+            <label for="sortOffers">Ordenar por</label>
+            <select id="sortOffers" class="form-select">
+              <option value="recent">Más recientes</option>
+              <option value="title">Nombre del cargo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- FILTERS -->
+          <aside class="col-lg-3">
+            <div class="filter-panel">
+              <div class="filter-heading">
+                <h3>Filtrar ofertas</h3>
+                <button type="button" id="clearFilters">Limpiar</button>
+              </div>
+
+              <div class="filter-group">
+                <h4>Jornada</h4>
+                <label><input type="checkbox" class="filter-contract" value="Tiempo completo"> Tiempo completo</label>
+                <label><input type="checkbox" class="filter-contract" value="Medio tiempo"> Medio tiempo</label>
+              </div>
+
+              <div class="filter-group">
+                <h4>Modalidad</h4>
+                <label><input type="checkbox" class="filter-modality" value="Presencial"> Presencial</label>
+              </div>
+
+              <div class="filter-group">
+                <h4>Duración</h4>
+                <label><input type="checkbox" class="filter-duration" value="Estable"> Estable</label>
+                <label><input type="checkbox" class="filter-duration" value="Temporal"> Temporal</label>
+                <label><input type="checkbox" class="filter-duration" value="Por días"> Por días</label>
+              </div>
+
+              <div class="filter-group">
+                <h4>Zona</h4>
+                <label><input type="checkbox" class="filter-city" value="Meléndez"> Meléndez, Cali</label>
+              </div>
+
+              <div class="offers-filter-note">
+                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                <span>Por ahora, todas las oportunidades están concentradas en Meléndez.</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- JOB LIST -->
+          <div class="col-lg-9">
+            <div class="job-list" id="jobList">
+
+              <article class="job-result"
+                data-title="Auxiliar de tienda"
+                data-company="Tienda La Esquina"
+                data-city="Meléndez"
+                data-modality="Presencial"
+                data-contract="Medio tiempo"
+                data-duration="Estable"
+                data-date="2026-12-02">
+
+                <div class="result-logo logo-purple">T</div>
+                <div class="result-content">
+                  <div class="result-meta">
+                    <span>Tienda La Esquina</span>
+                    <span class="job-tag">Medio tiempo</span>
+                    <span class="job-duration-tag">Estable</span>
+                  </div>
+                  <h3>Auxiliar de tienda</h3>
+                  <div class="result-details">
+                    <span><i class="bi bi-geo-alt"></i> Meléndez, Cali</span>
+                    <span><i class="bi bi-shop"></i> Presencial</span>
+                    <span><i class="bi bi-clock"></i> Turnos rotativos</span>
+                  </div>
+                  <p>Apoyo en atención al cliente, organización de productos, surtido y tareas generales de la tienda.</p>
+                  <div class="result-bottom">
+                    <span>Pago a convenir</span>
+                    <a href="detalle-oferta.html" class="result-link">Ver oferta <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                  <div class="job-extra-tags">
+                    <span><i class="bi bi-check-circle"></i> No requiere experiencia</span>
+                    <span><i class="bi bi-mortarboard"></i> Ideal para primer empleo</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="job-result"
+                data-title="Auxiliar de cafetería"
+                data-company="Café del Parque"
+                data-city="Meléndez"
+                data-modality="Presencial"
+                data-contract="Medio tiempo"
+                data-duration="Temporal"
+                data-date="2026-12-01">
+
+                <div class="result-logo logo-lavender">C</div>
+                <div class="result-content">
+                  <div class="result-meta">
+                    <span>Café del Parque</span>
+                    <span class="job-tag">Medio tiempo</span>
+                    <span class="job-duration-tag">Temporal</span>
+                  </div>
+                  <h3>Auxiliar de cafetería</h3>
+                  <div class="result-details">
+                    <span><i class="bi bi-geo-alt"></i> Meléndez, Cali</span>
+                    <span><i class="bi bi-shop"></i> Presencial</span>
+                    <span><i class="bi bi-clock"></i> Turno de tarde</span>
+                  </div>
+                  <p>Apoyo en servicio al cliente, preparación básica de bebidas, entrega de pedidos y limpieza del espacio.</p>
+                  <div class="result-bottom">
+                    <span>Pago a convenir</span>
+                    <span class="demo-detail-unavailable">Solo listado</span>
+                  </div>
+                  <div class="job-extra-tags">
+                    <span><i class="bi bi-check-circle"></i> No requiere experiencia</span>
+                    <span><i class="bi bi-mortarboard"></i> Capacitación inicial</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="job-result"
+                data-title="Apoyo en panadería"
+                data-company="Panadería La Tradición"
+                data-city="Meléndez"
+                data-modality="Presencial"
+                data-contract="Tiempo completo"
+                data-duration="Estable"
+                data-date="2026-11-30">
+
+                <div class="result-logo logo-gray">P</div>
+                <div class="result-content">
+                  <div class="result-meta">
+                    <span>Panadería La Tradición</span>
+                    <span class="job-tag">Tiempo completo</span>
+                    <span class="job-duration-tag">Estable</span>
+                  </div>
+                  <h3>Apoyo en panadería</h3>
+                  <div class="result-details">
+                    <span><i class="bi bi-geo-alt"></i> Meléndez, Cali</span>
+                    <span><i class="bi bi-shop"></i> Presencial</span>
+                    <span><i class="bi bi-clock"></i> Jornada completa</span>
+                  </div>
+                  <p>Organización de productos, empaque, atención en mostrador y apoyo en actividades sencillas del establecimiento.</p>
+                  <div class="result-bottom">
+                    <span>Pago a convenir</span>
+                    <span class="demo-detail-unavailable">Solo listado</span>
+                  </div>
+                  <div class="job-extra-tags">
+                    <span><i class="bi bi-check-circle"></i> No requiere experiencia</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="job-result"
+                data-title="Auxiliar de domicilios"
+                data-company="Mercadito Meléndez"
+                data-city="Meléndez"
+                data-modality="Presencial"
+                data-contract="Medio tiempo"
+                data-duration="Por días"
+                data-date="2026-11-29">
+
+                <div class="result-logo logo-purple">M</div>
+                <div class="result-content">
+                  <div class="result-meta">
+                    <span>Mercadito Meléndez</span>
+                    <span class="job-tag">Medio tiempo</span>
+                    <span class="job-duration-tag">Por días</span>
+                  </div>
+                  <h3>Auxiliar de domicilios</h3>
+                  <div class="result-details">
+                    <span><i class="bi bi-geo-alt"></i> Meléndez, Cali</span>
+                    <span><i class="bi bi-shop"></i> Presencial</span>
+                    <span><i class="bi bi-clock"></i> Horario flexible</span>
+                  </div>
+                  <p>Preparación y organización de pedidos, verificación de productos y apoyo en entregas cercanas al negocio.</p>
+                  <div class="result-bottom">
+                    <span>Pago a convenir</span>
+                    <span class="demo-detail-unavailable">Solo listado</span>
+                  </div>
+                  <div class="job-extra-tags">
+                    <span><i class="bi bi-check-circle"></i> No requiere experiencia</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="job-result"
+                data-title="Atención al cliente"
+                data-company="Papelería Punto y Línea"
+                data-city="Meléndez"
+                data-modality="Presencial"
+                data-contract="Tiempo completo"
+                data-duration="Temporal"
+                data-date="2026-11-28">
+
+                <div class="result-logo logo-lavender">L</div>
+                <div class="result-content">
+                  <div class="result-meta">
+                    <span>Papelería Punto y Línea</span>
+                    <span class="job-tag">Tiempo completo</span>
+                    <span class="job-duration-tag">Temporal</span>
+                  </div>
+                  <h3>Atención al cliente</h3>
+                  <div class="result-details">
+                    <span><i class="bi bi-geo-alt"></i> Meléndez, Cali</span>
+                    <span><i class="bi bi-shop"></i> Presencial</span>
+                    <span><i class="bi bi-clock"></i> Jornada completa</span>
+                  </div>
+                  <p>Atención en mostrador, organización de útiles, apoyo en impresiones y manejo básico de caja.</p>
+                  <div class="result-bottom">
+                    <span>Pago a convenir</span>
+                    <span class="demo-detail-unavailable">Solo listado</span>
+                  </div>
+                  <div class="job-extra-tags">
+                    <span><i class="bi bi-check-circle"></i> Se valora la disposición para aprender</span>
+                  </div>
+                </div>
+              </article>
+
+              <div class="empty-results d-none" id="emptyResults">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <h3>No encontramos resultados</h3>
+                <p>Prueba con otro cargo o limpia los filtros para ver todas las oportunidades.</p>
+                <button type="button" class="btn btn-primary-custom" id="resetSearch">Ver todas las ofertas</button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="offers-legal-note">
+      <div class="container">
+        <i class="bi bi-shield-check" aria-hidden="true"></i>
+        <p><strong>Un espacio para empezar con condiciones claras.</strong> Las oportunidades dirigidas a adolescentes deben respetar la normativa colombiana sobre edad mínima, autorización y condiciones especiales de trabajo.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-5">
+          <a href="../index.html" class="footer-brand" aria-label="De una, inicio">
+            <img src="../assets/logo-lavanda.svg" alt="De una" height="38">
+          </a>
+          <p>Conectando jóvenes de Meléndez<br>con oportunidades del barrio.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Explora</h4>
+          <a href="ofertas.html">Ofertas</a>
+          <a href="../index.html#como-funciona">Cómo funciona</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Plataforma</h4>
+          <a href="acceso.html">Candidatos</a>
+          <a href="../index.html#empresas">Empresas</a>
+        </div>
+        <div class="col-lg-3">
+          <h4>Demo académica</h4>
+<p>Las oportunidades y los perfiles son ficticios.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 De una · Proyecto académico de demostración.</span>
+        <span>Hecho en Meléndez, Cali.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../script.js"></script>
+  <script src="../offers.js"></script>
+</body>
+</html>

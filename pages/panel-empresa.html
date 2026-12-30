@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Panel de empresa | De una</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../styles.css" rel="stylesheet"/>
+</head>
+<body class="dashboard-body">
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top dashboard-navbar">
+<div class="container-fluid px-lg-5">
+<a aria-label="De una, inicio" class="navbar-brand" href="../index.html"><img alt="De una" class="logo-img" src="../assets/logo-morado.svg"/></a>
+<div class="d-flex align-items-center gap-3 ms-auto">
+<a class="dashboard-explore" href="ofertas.html">
+<i class="bi bi-search"></i>
+<span>Ver ofertas</span>
+</a>
+<div class="dropdown">
+<button class="dashboard-user dropdown-toggle" data-bs-toggle="dropdown">
+<span class="dashboard-avatar">N</span>
+<span class="d-none d-md-inline">Tienda La Esquina</span>
+</button>
+<ul class="dropdown-menu dropdown-menu-end">
+<li><a class="dropdown-item" href="perfil-empresa.html">Ver empresa</a></li>
+<li><a class="dropdown-item" href="acceso.html">Cerrar sesión</a></li>
+</ul>
+</div>
+</div>
+</div>
+</nav>
+<main class="dashboard-page company-dashboard">
+<div class="container-fluid px-lg-5">
+<div class="row g-4">
+<!-- SIDEBAR -->
+<aside class="col-lg-3 col-xl-2">
+<div class="dashboard-sidebar">
+<div class="sidebar-user">
+<div class="dashboard-avatar large">N</div>
+<strong>Tienda La Esquina</strong>
+<span>Cuenta de empresa</span>
+</div>
+<span class="sidebar-label">GESTIÓN</span>
+<nav class="dashboard-menu">
+<a class="dashboard-menu-link active" href="#resumen">
+<i class="bi bi-grid"></i> Resumen
+              </a>
+<a class="dashboard-menu-link" href="#vacantes">
+<i class="bi bi-briefcase"></i> Mis vacantes
+                <span class="menu-count">2</span>
+</a>
+<a class="dashboard-menu-link" href="#candidatos">
+<i class="bi bi-people"></i> Candidatos
+                <span class="menu-count">8</span>
+</a>
+<a class="dashboard-menu-link" href="perfil-empresa.html">
+<i class="bi bi-building"></i> Perfil de empresa
+              </a>
+</nav>
+<div class="sidebar-help">
+<i class="bi bi-lightbulb"></i>
+<strong>Encuentra talento</strong>
+<p>Publica nuevas oportunidades y conecta con personas que quieren crecer.</p>
+<a href="publicar-vacante.html">Publicar vacante →</a>
+</div>
+<a class="dashboard-logout" href="acceso.html">
+<i class="bi bi-box-arrow-left"></i> Cerrar sesión
+            </a>
+</div>
+</aside>
+<!-- MAIN CONTENT -->
+<section class="col-lg-9 col-xl-10">
+<div class="dashboard-main">
+<!-- WELCOME -->
+<section class="dashboard-welcome" id="resumen">
+<div>
+<span class="section-label">ESPACIO DE EMPRESA</span>
+<h1>¡Hola, Tienda La Esquina!</h1>
+<p class="demo-note">Panel de demostración · Datos ficticios.</p>
+<p>Gestiona las vacantes de tu negocio y conecta con jóvenes de Meléndez.</p>
+</div>
+<a class="btn btn-primary-custom" href="publicar-vacante.html">
+<i class="bi bi-plus-lg"></i> Publicar vacante
+              </a>
+</section>
+<!-- STATS -->
+<div class="row g-3 dashboard-stats">
+<div class="col-md-4">
+<div class="dashboard-stat-card">
+<div class="stat-icon purple">
+<i class="bi bi-briefcase"></i>
+</div>
+<span>Vacantes activas</span>
+<strong>2</strong>
+<small>Oportunidades publicadas</small>
+</div>
+</div>
+<div class="col-md-4">
+<div class="dashboard-stat-card">
+<div class="stat-icon lavender">
+<i class="bi bi-people"></i>
+</div>
+<span>Postulaciones recibidas</span>
+<strong>8</strong>
+<small>Candidatos interesados</small>
+</div>
+</div>
+<div class="col-md-4">
+<div class="dashboard-stat-card">
+<div class="stat-icon green">
+<i class="bi bi-person-check"></i>
+</div>
+<span>Candidatos preseleccionados</span>
+<strong>2</strong>
+<small>En proceso de selección</small>
+</div>
+</div>
+</div>
+<!-- QUICK ACTION -->
+<section class="company-dashboard-banner">
+<div>
+<span class="section-label">AMPLÍA TU EQUIPO</span>
+<h2>El talento que buscas puede estar aquí.</h2>
+<p>Publica una vacante y encuentra personas con ganas de crecer.</p>
+</div>
+<a class="btn btn-lavender" href="publicar-vacante.html">
+                Crear una vacante <i class="bi bi-arrow-right"></i>
+</a>
+</section>
+<!-- VACANCIES -->
+<section class="dashboard-section" id="vacantes">
+<div class="dashboard-section-heading">
+<div>
+<span class="section-label">TUS OPORTUNIDADES</span>
+<h2>Mis vacantes</h2>
+</div>
+<a href="publicar-vacante.html">
+<i class="bi bi-plus-lg"></i> Nueva vacante
+                </a>
+</div>
+<div class="company-vacancy-list">
+<article class="company-dashboard-vacancy">
+<div class="company-dashboard-vacancy-main">
+<div class="mini-company-logo">N</div>
+<div>
+<h3>Auxiliar de tienda</h3>
+<p>
+<i class="bi bi-geo-alt"></i> Meléndez
+                        <span>·</span>
+<i class="bi bi-building"></i> Presencial
+                      </p>
+</div>
+</div>
+<div class="company-vacancy-applicants">
+<strong>5</strong>
+<span>Postulaciones</span>
+</div>
+<span class="vacancy-state active-state">Activa</span>
+<a aria-label="Ver candidatos" class="application-action" href="#candidatos">
+<i class="bi bi-arrow-up-right"></i>
+</a>
+</article>
+<article class="company-dashboard-vacancy">
+<div class="company-dashboard-vacancy-main">
+<div class="mini-company-logo lavender-logo">N</div>
+<div>
+<h3>Apoyo en inventario</h3>
+<p>
+<i class="bi bi-geo-alt"></i> Meléndez
+                        <span>·</span>
+<i class="bi bi-building"></i> Presencial
+                      </p>
+</div>
+</div>
+<div class="company-vacancy-applicants">
+<strong>3</strong>
+<span>Postulaciones</span>
+</div>
+<span class="vacancy-state active-state">Activa</span>
+<a aria-label="Ver candidatos" class="application-action" href="#candidatos">
+<i class="bi bi-arrow-up-right"></i>
+</a>
+</article>
+</div>
+</section>
+<!-- CANDIDATES -->
+<section class="dashboard-section" id="candidatos">
+<div class="dashboard-section-heading">
+<div>
+<span class="section-label">TALENTO INTERESADO</span>
+<h2>Candidatos recientes</h2>
+</div>
+<a href="#candidatos">Ver todos <i class="bi bi-arrow-right"></i></a>
+</div>
+<div class="dashboard-table-wrapper">
+<div class="dashboard-table-header company-candidate-header">
+<span>Candidato</span>
+<span>Vacante</span>
+<span>Fecha</span>
+<span>Estado</span>
+<span></span>
+</div>
+<article class="application-row company-candidate-row">
+<div class="application-job">
+<div class="candidate-mini-avatar">JP</div>
+<strong>Juan Pérez</strong>
+</div>
+<span class="application-company">Auxiliar de tienda</span>
+<span class="application-date">01 dic. 2026</span>
+<span class="application-status review">En revisión</span>
+<a aria-label="Ver perfil del candidato" class="application-action" href="perfil-candidato.html">
+<i class="bi bi-arrow-up-right"></i>
+</a>
+</article>
+<article class="application-row company-candidate-row">
+<div class="application-job">
+<div class="candidate-mini-avatar lavender-avatar">LM</div>
+<strong>Laura Martínez</strong>
+</div>
+<span class="application-company">Apoyo en inventario</span>
+<span class="application-date">30 nov. 2026</span>
+<span class="application-status selected">Preseleccionado</span>
+<a aria-label="Ver perfil del candidato" class="application-action" href="perfil-candidato.html">
+<i class="bi bi-arrow-up-right"></i>
+</a>
+</article>
+<article class="application-row company-candidate-row">
+<div class="application-job">
+<div class="candidate-mini-avatar gray-avatar">CR</div>
+<strong>Carlos Rodríguez</strong>
+</div>
+<span class="application-company">Auxiliar de tienda</span>
+<span class="application-date">29 nov. 2026</span>
+<span class="application-status review">En revisión</span>
+<a aria-label="Ver perfil del candidato" class="application-action" href="perfil-candidato.html">
+<i class="bi bi-arrow-up-right"></i>
+</a>
+</article>
+</div>
+</section>
+</div>
+</section>
+</div>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../script.js"></script>
+<script src="../dashboard.js"></script>
+</body>
+</html>
