@@ -16,6 +16,8 @@ The academic team contributed the visual identity, including the logo, and other
 
 ## Explore the prototype
 
+**[Live demo](https://andreyrgm.github.io/de-una/)** · No installation required.
+
 1. Open `index.html` in a web browser, or serve the project locally (for example, with VS Code Live Server or `python -m http.server`).
 2. Browse the offers, try the filters, and open the **Auxiliar de tienda** sample detail.
 3. Use the demo accounts to explore the candidate and business dashboards.
