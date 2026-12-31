@@ -16,7 +16,9 @@ The academic team contributed the visual identity, including the logo, and other
 
 ## Explore the prototype
 
-**[Live demo](https://andreyrgm.github.io/de-una/)** · No installation required.
+**[Live demo](https://andreyrgm.github.io/de-una/)** · **[UX/UI case study on Behance](https://www.behance.net/gallery/260666645/De-Una-Plataforma-web-de-oportunidades-laborales)**
+
+No installation required.
 
 1. Open `index.html` in a web browser, or serve the project locally (for example, with VS Code Live Server or `python -m http.server`).
 2. Browse the offers, try the filters, and open the **Auxiliar de tienda** sample detail.
